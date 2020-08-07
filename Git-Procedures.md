@@ -1,1 +1,1 @@
-This page will describe the procedures for performing certain options in git. It will reference the instructions on the Git page in the GitHub Desktop section, although the Git with the Command Line section will also work.
+This page will describe the procedures for performing certain options in git. It will reference the instructions on the Git page in the GitHub Desktop section, although the Git with the Command Line section will also work. Mainly used for the git page examples right now.
