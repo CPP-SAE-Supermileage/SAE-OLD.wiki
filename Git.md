@@ -30,6 +30,14 @@ Once changes have been made in an editor (such as Visual Studio Code which can b
 
 Once your changes have been committed as outlined above, you'll need to push your branch. If this is new branch, the tab on the right should show "Publish branch". If this is a prexisting branch it will say "Push origin". 
 
+### Pulling Changes
+
+![](images/desktopFetch.png)
+
+![](images/desktopPull.png)
+
+After pushing your changes on a new branch, you'll want to pull down the most recent version of master. First switch to master in the "Current branch" tab, then select "master" from the list. Next click the "Fetch origin" button in the rightmost tab. If changes are available, click the "Pull origin" button or tab when they appear. This will get you the most recent version of the master branch.
+
 ## Using Git with the Command Line
 
 Download and install git from [here](https://git-scm.com/downloads). Verify the installation by typing `git` in the command line (terminal on a Mac). The code for this tutorial is designed for Windows but should be the same as on Mac and Linux. **NOTE: Portions of code in angled brackets, like \<your-url> should be replaced, brackets and all, with the variable referenced.**
