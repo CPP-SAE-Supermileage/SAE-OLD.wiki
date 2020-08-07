@@ -10,10 +10,10 @@ Download and install GitHub desktop from [here](https://desktop.github.com/). Ma
 
 ![](images/desktopClone.gif)
 
-To clone a repo for use, click on the "Current repository button in the upper left"
+To clone a repo for use, click on the "Current repository" button in the upper left. You can select a repo from your account (as shown above) or enter the git url for the repo.
 
+### Creating a new Branch
 
-## Using Git with the Command Line
 ![](images/desktopBranch.gif)
 
 When creating a branch for updates and fixes, **always** base it off the master branch. To create a new branch open the branch menu at the top and select "New branch....". If you have already made changes on the master branch, you will be asked if you want to move these changes to your new branch. **NOTE: When creating new branches, the names should be in all lowercase with hyphens seperating the words, ex. new-branch. Branch names should either describe what was changed or be your name-dev for the SAE repo.** Once the branch has been created, the name of the branch should be present in the "Current branch" tab at the top. Any new changes will be recorded in this branch.
