@@ -26,9 +26,9 @@ Once changes have been made in an editor (such as Visual Studio Code which can b
 
 ### Pushing Changes
 
-![](images/desktopPushing.gif)
+![](images/desktopPush.png)
 
-Once your changes have been committed as outlined above, you'll need to push your branch. If this is new branch, the tab on the right should show "Publish branch". If this is a prexisting branch it will say "Push origin". 
+Once your changes have been committed as outlined above, you'll need to push your branch. If this is new branch, the tab on the right should show "Publish branch". If this is a prexisting branch it will say "Push origin". Either way, click the rightmost tab or the "Push origin" button to push your branch to GitHub. Check on the website to make sure that branch was updated recently.
 
 ### Pulling Changes
 
