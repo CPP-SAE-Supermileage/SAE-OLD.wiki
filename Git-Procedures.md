@@ -1,0 +1,1 @@
+This page will describe the procedures for performing certain options in git. It will reference than instruction on the Git page in the GitHub Desktop section, although the Git with the Command Line section will also work.
